@@ -1,5 +1,5 @@
-Resource Group : 
-Keyvault : 
-Storage Account : 
+Resource Group 
+Keyvault
+Storage Account
 
 
