@@ -1,1 +1,0 @@
-ITS DevOps Team
