@@ -6,5 +6,5 @@ Vault access policy configured for DevOps team to have full access \
 Firewall  - Public Endpoint (all networks) \
 **Storage Account: devopstfstg001** \
 Performance: Standard \
-Replication: LRS \ 
+Replication: LRS \
 Default everything else
