@@ -1,5 +1,4 @@
-Resource Group 
-Keyvault
+Resource Group \
+Keyvault \
 Storage Account
-
 
