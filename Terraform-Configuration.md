@@ -3,5 +3,8 @@
 Standard SKU \
 Default soft delete policy \
 Vault access policy configured for DevOps team to have full access \
-**Storage Account: name** \
-aa
+Firewall  - Public Endpoint (all networks) \
+**Storage Account: devopstfstg001** \
+Performance: Standard \
+Replication: LRS \ 
+Default everything else
