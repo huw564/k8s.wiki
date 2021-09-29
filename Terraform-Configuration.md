@@ -19,6 +19,7 @@ Create "tfplancontainer" & "tfstatecontainer" containers
 **App Registration: devops-tf-sp** \
 Single-Tenant \
 Remove API Permissions \
+Create secret (note value) \
 Assign subscription ownership \
 Assign to key-vault access policy (Get for Key, Certificate & Secret)
 
