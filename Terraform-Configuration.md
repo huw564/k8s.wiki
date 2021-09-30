@@ -37,7 +37,7 @@ tfstatecontainer
 
 
 ## GitHub Configuration
-Create repository secret for Service Principal connection to Azure in the repository settings using the below code \ 
+Create a repository secret for the Service Principal connection to Azure in the repository settings using the below code, this is then used to retrieve Key Vault secrets for consumption within our actions.
 
 ```
 {
@@ -51,8 +51,8 @@ Create repository secret for Service Principal connection to Azure in the reposi
 ## Creating a Terraform deployment
 
 Create a new folder and deploy file in the infrastructure folder within the repository \
-Create an Environment within GitHub \
-Create all required secrets within the GitHub environment \
+Create an Environment within GitHub (i.e. devops-dev-rg-001) \
+Create all required secrets within the GitHub environment (i.e, tfstatename etc.) \
 Create a YAML File in the "k8s/.github/workflows" directory for the action 
 
 ## Defining a YAML Release
