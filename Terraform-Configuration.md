@@ -50,9 +50,9 @@ Create repository secret for Service Principal connection to Azure in the reposi
 
 ## Creating a Terraform deployment
 
-Create a new folder and deploy file in the infrastructure folder within the repository \ 
-Create an Environment within GitHub \ 
-Create all required secrets within the GitHub environment \ 
+Create a new folder and deploy file in the infrastructure folder within the repository \
+Create an Environment within GitHub \
+Create all required secrets within the GitHub environment \
 Create a YAML File in the "k8s/.github/workflows" directory for the action 
 
 ## Defining a YAML Release
