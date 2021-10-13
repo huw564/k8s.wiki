@@ -11,3 +11,29 @@ The following Resource Groups are required and will be Terraformed.
 
 
 ## AKSPoC-RG-ContainerRegistry
+Contains
+
+1. Container Registry
+
+## AKSPoC-RG-FileStorage
+Contains
+1. Storage Account
+
+## AKSPoC-RG-JumpBox
+Contains
+1. Virtual Machine
+2. VNet
+
+## AKSPoC-RG-KeyVault
+Contains
+1. Keyvault
+
+## AKSPoC-RG-Kubernetes-LogAnalytics
+Contains
+1. Log Analytics Workspace
+
+## AKSPoC-RG-SQLDB
+Contains
+1. SQL Server
+2. SQL DB
+3. Cosmos DB
