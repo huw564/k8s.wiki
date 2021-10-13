@@ -9,10 +9,17 @@ The following Resource Groups are required and will be Terraformed.
 	AKSPoC-RG-Kubernetes-LogAnalytics
 	AKSPoC-RG-SQLDB
 
+ToDo...
+
+Create a module folder within the code repo
+Create the above required modules
+Design and Write the Deploy files for the above RGs and their contents
+
+
+
 ## AKSPoC-RG-ContainerRegistry
 Contains
-
-1. Container Registry
+### 1. Container Registry
 ## AKSPoC-RG-FileStorage
 Contains
 ### 1. Storage Account
