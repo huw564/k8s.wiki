@@ -17,12 +17,12 @@ Contains
 
 ## AKSPoC-RG-FileStorage
 Contains
-1. Storage Account
+### 1. Storage Account
 
 ## AKSPoC-RG-JumpBox
 Contains
-1. Virtual Machine
-2. VNet
+### 1. Virtual Machine
+### 2. VNet
 
 ## AKSPoC-RG-KeyVault
 Contains
