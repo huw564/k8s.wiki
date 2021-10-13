@@ -1,6 +1,6 @@
 # Resource Groups
 
-The following Resource Groups are required and will be Terrafomred.
+The following Resource Groups are required and will be Terraformed.
 
 	AKSPoC-RG-ContainerRegistry
 	AKSPoC-RG-FileStorage
@@ -9,3 +9,5 @@ The following Resource Groups are required and will be Terrafomred.
 	AKSPoC-RG-Kubernetes-LogAnalytics
 	AKSPoC-RG-SQLDB
 
+
+## AKSPoC-RG-ContainerRegistry
