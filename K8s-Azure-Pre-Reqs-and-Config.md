@@ -9,12 +9,10 @@ The following Resource Groups are required and will be Terraformed.
 	AKSPoC-RG-Kubernetes-LogAnalytics
 	AKSPoC-RG-SQLDB
 
-
 ## AKSPoC-RG-ContainerRegistry
 Contains
 
 1. Container Registry
-
 ## AKSPoC-RG-FileStorage
 Contains
 ### 1. Storage Account
