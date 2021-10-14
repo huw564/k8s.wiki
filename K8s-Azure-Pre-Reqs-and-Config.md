@@ -2,12 +2,12 @@
 
 The following Resource Groups are required and will be Terraformed.
 
-	AKSPoC-RG-ContainerRegistry
+	akspoc-acr-dev-rg-001
 	akspoc-stgacc-dev-rg-001
-	AKSPoC-RG-JumpBox
-	AKSPoC-RG-KeyVault
-	AKSPoC-RG-Kubernetes-LogAnalytics
-	AKSPoC-RG-SQLDB
+	akspoc-vm-dev-rg-001
+	akspoc-kv-dev-rg-001
+	akspoc-loganalytics-dev-rg-001
+	akspoc-datastore-dev-rg-001
 
 ToDo...
 
