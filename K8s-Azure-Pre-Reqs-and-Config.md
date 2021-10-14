@@ -17,27 +17,28 @@ Design and Write the Deploy files for the above RGs and their contents
 
 
 
-## AKSPoC-RG-ContainerRegistry
+## akspoc-acr-dev-rg-001
 Contains
 ### 1. Container Registry
-## AKSPoC-RG-FileStorage
+
+## akspoc-stgacc-dev-rg-001
 Contains
 ### 1. Storage Account
 
-## AKSPoC-RG-JumpBox
+## akspoc-vm-dev-rg-001
 Contains
 ### 1. Virtual Machine
 ### 2. VNet
 
-## AKSPoC-RG-KeyVault
+## akspoc-kv-dev-rg-001
 Contains
 1. Keyvault
 
-## AKSPoC-RG-Kubernetes-LogAnalytics
+## akspoc-loganalytics-dev-rg-001
 Contains
 1. Log Analytics Workspace
 
-## AKSPoC-RG-SQLDB
+## akspoc-datastore-dev-rg-001
 Contains
 1. SQL Server
 2. SQL DB
