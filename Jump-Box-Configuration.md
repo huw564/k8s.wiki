@@ -1,5 +1,5 @@
-`
-``#Install Azure Powershell
+```
+#Install Azure Powershell
 Install-Module -Name Az -Verbose -AllowClobber -Force
 #Install Azure CLI as shown below
 $ProgressPreference = 'SilentlyContinue'; Invoke-WebRequest -Uri https://aka.ms/installazurecliwindows -OutFile .\AzureCLI.msi; Start-Process msiexec.exe -Wait -ArgumentList '/I AzureCLI.msi /quiet'; rm .\AzureCLI.msi
@@ -22,4 +22,4 @@ $env:AAD_SERVICE_PRINCIPAL_CLIENT_ID="xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 $env:AAD_SERVICE_PRINCIPAL_CLIENT_SECRET="xxxxxxxxxxxxxxxxxxxxxxxxxxx"
 kubectl get services 
 kubectl get nodes
-``
+```
